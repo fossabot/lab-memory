@@ -1,4 +1,6 @@
 # lab-memory
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdarthzen%2Flab-memory.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fdarthzen%2Flab-memory?ref=badge_shield)
+
 
 Joint human+AI memory for the [ash4d lab](https://github.com/darthzen/lab-fleet): a three-tier
 system where each store does only what it's best at, with **all inference on local Ollama**.
@@ -32,3 +34,7 @@ P1 Karakeep deploy -> P2 ingest worker -> P3 lab-memory MCP -> P4 promotion & hy
 - `worker/` - ingest CronJob, Python on SUSE BCI (P2)
 - `mcp/` - lab-memory FastMCP server: `recall()` / `save()` (P3)
 - `docs/conventions.md` - tag taxonomy + promotion criteria (P1)
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdarthzen%2Flab-memory.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fdarthzen%2Flab-memory?ref=badge_large)
